@@ -1,0 +1,110 @@
+{"DeviceListe": [{
+    "DeviceID": 0,
+    "DeviceSN32": "02001109",
+    "DeviceName": "mv_esp",
+    "DeviceType": "master",
+    "DeviceVersion": "1017"
+}],"ChannelU":[{
+    "ChannelID": 11,
+    "ChannelNumber": 1,
+    "ChannelName": "U1",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4
+},{
+    "ChannelID": 12,
+    "ChannelNumber": 2,
+    "ChannelName": "U2",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4
+},{
+    "ChannelID": 13,
+    "ChannelNumber": 3,
+    "ChannelName": "U3",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4
+}],"ChannelI":[{
+    "ChannelID": 14,
+    "ChannelNumber": 1,
+    "ChannelName": "Voie4 - engelbourg-1 - pdua_32",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 0,
+    "MinChannel": 4,
+    "DeviceVersion": "1017"
+},{
+    "ChannelID": 15,
+    "ChannelNumber": 2,
+    "ChannelName": "Voie5 - fleckenstein-10 - pdua_",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 0,
+    "MinChannel": 4,
+    "DeviceVersion": "1017"
+},{
+    "ChannelID": 16,
+    "ChannelNumber": 3,
+    "ChannelName": "Voie6 - fleckenstein-10 - pdub_",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 0,
+    "MinChannel": 4,
+    "DeviceVersion": "1017"
+}],"Status": [{"datetime":"20261002 122451.075398","lastEvent":"19700101 010000.000000","Udata":[{
+    "UId": 11,
+    "U": 230.280258179,
+    "H": 50.019207001,
+    "st": 48,
+    "OvR": 0
+},{
+    "UId": 12,
+    "U": 1.803518772,
+    "st": 48,
+    "OvR": 0
+},{
+    "UId": 13,
+    "U": 1.805925608,
+    "st": 48,
+    "OvR": 0
+}],"Idata":[{
+    "IId": 14,
+    "W": 18.127561569,
+    "VAR": -5.38812685,
+    "V": 230.280258179,
+    "VA": 40.845680237,
+    "A": 0.177378923,
+    "Wh": 605306,
+    "VAh": 1047736.6875,
+    "VARh": -390280.625,
+    "st": 48,
+    "OvR": 0
+},{
+    "IId": 15,
+    "W": 20.365465164,
+    "VAR": -5.459613323,
+    "V": 230.280258179,
+    "VA": 44.867298126,
+    "A": 0.194844842,
+    "Wh": 480608.9375,
+    "VAh": 844098,
+    "VARh": 539677.375,
+    "st": 48,
+    "OvR": 0
+},{
+    "IId": 16,
+    "W": 0,
+    "VAR": 0,
+    "V": 230.280258179,
+    "VA": 0,
+    "A": 0,
+    "Wh": 605286.625,
+    "VAh": 982825.75,
+    "VARh": 679578.5625,
+    "st": 48,
+    "OvR": 0
+}]}]}

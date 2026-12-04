@@ -1,0 +1,36 @@
+# One-shot runs of the driver image (docker/Dockerfile) against one MV2
+# (docs/docker.md):
+#
+# Copy examples/adecwatts.example.toml to examples/adecwatts.toml and edit it.
+#
+#   export ADECWATTS_PORT=/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0
+#   export ADECWATTS_CONFIG_DIR=$PWD/examples ADECWATTS_OUTPUT_DIR=$HOME/adecwatts-out
+#   docker compose -f docker/docker-compose.yml build
+#   docker compose -f docker/docker-compose.yml run --rm -T adecwatts \
+#       read --config /config/adecwatts.toml --seconds 60 -o run.ndjson
+#
+# Safe and explicit: not privileged, one device (the MV2's port, mapped at the
+# same path inside and out, so that one TOML serves the host and the
+# container), the config directory read-only, no network. `check --web` needs
+# the web UI's network: run it on the host. The container refuses to start
+# while the port is absent.
+
+services:
+  adecwatts:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      labels:
+        org.icube.adecwatts-dev: "1"
+    image: ${ADECWATTS_IMAGE:-adecwatts-dev}
+    network_mode: none
+    privileged: false
+    devices:
+      - "${ADECWATTS_PORT:?set ADECWATTS_PORT to the MV2's serial port}:${ADECWATTS_PORT}"
+    group_add:
+      - dialout
+    volumes:
+      - "${ADECWATTS_CONFIG_DIR:?set ADECWATTS_CONFIG_DIR to the directory of the TOML}:/config:ro"
+      - "${ADECWATTS_OUTPUT_DIR:?set ADECWATTS_OUTPUT_DIR to a directory for the outputs}:/data"
+    labels:
+      org.icube.adecwatts-dev: "1"

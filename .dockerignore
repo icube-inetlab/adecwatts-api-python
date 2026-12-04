@@ -1,0 +1,17 @@
+# Build context of docker/Dockerfile (the repository root): the package and its
+# lock only, no history, environments, caches, tests or captures.
+.git
+.venv/
+build/
+*.egg-info/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+tests/
+**/*.bin
+.claude/
+CLAUDE.md
+# Untracked local notes of a working copy.
+**/*handoff*.md
+**/*.private.*

@@ -1,0 +1,254 @@
+{"DeviceListe": [{
+    "DeviceID": 0,
+    "DeviceSN32": "02001109",
+    "DeviceName": "mv_esp",
+    "DeviceType": "master",
+    "DeviceVersion": "1017"
+},{
+    "DeviceID": 1,
+    "DeviceSN32": "04001121",
+    "DeviceName": "mv_esp",
+    "DeviceType": "slave",
+    "DeviceVersion": "179"
+}],"ChannelU":[{
+    "ChannelID": 11,
+    "ChannelNumber": 1,
+    "ChannelName": "U1",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4
+},{
+    "ChannelID": 12,
+    "ChannelNumber": 2,
+    "ChannelName": "U2",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4
+},{
+    "ChannelID": 13,
+    "ChannelNumber": 3,
+    "ChannelName": "U3",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4
+}],"ChannelI":[{
+    "ChannelID": 14,
+    "ChannelNumber": 1,
+    "ChannelName": "Voie4 - engelbourg-1 - pdua_32",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 4,
+    "DeviceVersion": "1017"
+},{
+    "ChannelID": 15,
+    "ChannelNumber": 2,
+    "ChannelName": "Voie5 - fleckenstein-10 - pdua_",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 4,
+    "DeviceVersion": "1017"
+},{
+    "ChannelID": 16,
+    "ChannelNumber": 3,
+    "ChannelName": "Voie6 - fleckenstein-10 - pdub_",
+    "ChannelDeviceSN32": "02001109",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 4,
+    "DeviceVersion": "1017"
+},{
+    "ChannelID": 21,
+    "ChannelNumber": 1,
+    "ChannelName": "Voie1 - engelbourg-1 - pdub_32",
+    "ChannelDeviceSN32": "04001121",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 1,
+    "DeviceVersion": "179"
+},{
+    "ChannelID": 22,
+    "ChannelNumber": 2,
+    "ChannelName": "Voie2 - engelbourg-3 - pdua_34",
+    "ChannelDeviceSN32": "04001121",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 1,
+    "DeviceVersion": "179"
+},{
+    "ChannelID": 23,
+    "ChannelNumber": 3,
+    "ChannelName": "Voie3 - engelbourg-3 - pdub_34",
+    "ChannelDeviceSN32": "04001121",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 1,
+    "DeviceVersion": "179"
+},{
+    "ChannelID": 24,
+    "ChannelNumber": 4,
+    "ChannelName": "Voie4 - engelbourg-2 - pdua_33",
+    "ChannelDeviceSN32": "04001121",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 1,
+    "DeviceVersion": "179"
+},{
+    "ChannelID": 25,
+    "ChannelNumber": 5,
+    "ChannelName": "Voie5 - engelbourg-2 - pdub_33",
+    "ChannelDeviceSN32": "04001121",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 1,
+    "DeviceVersion": "179"
+},{
+    "ChannelID": 26,
+    "ChannelNumber": 6,
+    "ChannelName": "Voie6 - engelbourg-4 - pdua_35",
+    "ChannelDeviceSN32": "04001121",
+    "MinChannelMaster": 4,
+    "ChannelIsInverted": false,
+    "ChannelPhaseID": 11,
+    "MaxDeviceID": 1,
+    "MinChannel": 1,
+    "DeviceVersion": "179"
+}],"Status": [{"datetime":"20260930 160027.175299","lastEvent":"19700101 010000.000000","Udata":[{
+    "UId": 11,
+    "U": 229.893264771,
+    "H": 50.028816223,
+    "st": 48,
+    "OvR": 0
+},{
+    "UId": 12,
+    "U": 1.82007432,
+    "st": 48,
+    "OvR": 0
+},{
+    "UId": 13,
+    "U": 1.824999332,
+    "st": 48,
+    "OvR": 0
+}],"Idata":[{
+    "IId": 14,
+    "W": 18.263109207,
+    "VAR": -4.961264133,
+    "V": 229.893264771,
+    "VA": 36.980098724,
+    "A": 0.160868287,
+    "Wh": 605090.4375,
+    "VAh": 1047135.875,
+    "VARh": -389995.8125,
+    "st": 48,
+    "OvR": 0
+},{
+    "IId": 15,
+    "W": 17.860754013,
+    "VAR": -5.050572395,
+    "V": 229.893264771,
+    "VA": 36.322181702,
+    "A": 0.15800935,
+    "Wh": 480458,
+    "VAh": 843710.375,
+    "VARh": 539805.625,
+    "st": 48,
+    "OvR": 0
+},{
+    "IId": 16,
+    "W": 0,
+    "VAR": 0,
+    "V": 229.893264771,
+    "VA": 0,
+    "A": 0,
+    "Wh": 605286.625,
+    "VAh": 982825.75,
+    "VARh": 679578.5625,
+    "st": 48,
+    "OvR": 0
+},{
+    "IId": 21,
+    "W": 18.230167389,
+    "VAR": -4.862868309,
+    "V": 229.893264771,
+    "VA": 36.770183563,
+    "A": 0.159955502,
+    "Wh": 261894.609375,
+    "VAh": 673985.0625,
+    "VARh": -383785.0625,
+    "st": 0,
+    "OvR": 0
+},{
+    "IId": 22,
+    "W": 17.830091476,
+    "VAR": -5.00009346,
+    "V": 229.893264771,
+    "VA": 36.112926483,
+    "A": 0.1570988,
+    "Wh": 477137.75,
+    "VAh": 860803.125,
+    "VARh": -398516.5625,
+    "st": 0,
+    "OvR": 0
+},{
+    "IId": 23,
+    "W": 0,
+    "VAR": 0,
+    "V": 229.893264771,
+    "VA": 0,
+    "A": 0,
+    "Wh": 334708.9375,
+    "VAh": 787402.125,
+    "VARh": -387037.8125,
+    "st": 0,
+    "OvR": 0
+},{
+    "IId": 24,
+    "W": 0,
+    "VAR": 0,
+    "V": 229.893264771,
+    "VA": 0,
+    "A": 0,
+    "Wh": 540435.5,
+    "VAh": 964467.25,
+    "VARh": -389445.59375,
+    "st": 0,
+    "OvR": 0
+},{
+    "IId": 25,
+    "W": 0,
+    "VAR": 0,
+    "V": 229.893264771,
+    "VA": 0,
+    "A": 0,
+    "Wh": 246437.796875,
+    "VAh": 657954.3125,
+    "VARh": -378726.1875,
+    "st": 0,
+    "OvR": 0
+},{
+    "IId": 26,
+    "W": 0,
+    "VAR": 0,
+    "V": 229.893264771,
+    "VA": 0,
+    "A": 0,
+    "Wh": 815864,
+    "VAh": 1311851,
+    "VARh": -393974.375,
+    "st": 0,
+    "OvR": 0
+}]}]}

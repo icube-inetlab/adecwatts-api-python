@@ -1,0 +1,46 @@
+# Adecwatts MV2 driver configuration: every field, with placeholders.
+# Rules: docs/configuration.md. Validate with: adecwatts channels --config FILE
+
+# One table per MV2 master. A run reads one device (--device SN when several).
+[[device]]
+# Used in series ids ("<name>/m1.ch2/current"): letters, digits, . _ -
+name = "site-a"
+# The master module's serial number (printed on the module, listed by the web UI).
+serial_number = "02000000"
+# Prefer the stable by-id path. Two masters with the factory CP2102 serial 0001
+# share one by-id name: use /dev/serial/by-path/... then.
+port = "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0"
+# Optional, default 50. Only 50 Hz is validated; 60 is refused.
+mains_hz = 50
+# Optional: the master's web UI, used only by `adecwatts check --web` (read-only).
+web_url = "http://192.0.2.10"
+
+  # Block 0: the master, always first. id 0.
+  [[device.module]]
+  id = 0
+  serial_number = "02000000"
+  kind = "master-tri"            # the mono master is not supported
+  # index 1..3 on a tri master. phase = the voltage the current is measured
+  # against (as set in the web UI), default 1. enabled = selected by default.
+  channels = [
+    { index = 1, name = "main feed", phase = 1 },
+    { index = 2, name = "spare", phase = 1, enabled = false },
+  ]
+
+  # The 6I modules follow in ascending serial number: that is their block order.
+  # id 1 or more, unique; it names the channels (m<id>.ch<index>).
+  [[device.module]]
+  id = 1
+  serial_number = "04000001"
+  kind = "6I"
+  # index 1..6 on a 6I. group and tags are informational (run record).
+  channels = [
+    { index = 1, name = "rack 1", group = "server room", tags = ["it", "ups"] },
+    { index = 2, name = "rack 2", group = "server room" },
+  ]
+
+  # A module without channels still takes its block.
+  [[device.module]]
+  id = 2
+  serial_number = "04000002"
+  kind = "6I"
